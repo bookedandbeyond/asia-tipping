@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Asia Tipping Guide | Booked &amp; Beyond</title>
+  <meta name="description" content="Tipping customs for restaurants, private transfers, tour guides and hotels across East Asia and South Asia. A Booked &amp; Beyond travel resource." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --warm-slate:   #2E2030;
+      --slate-deep:   #241828;
+      --slate-mid:    #3a2840;
+      --cherry:       #CC3860;
+      --cherry-deep:  #a82e4e;
+      --cherry-light: #e84d74;
+      --dusty-rose:   #F4E2EC;
+      --dusty-mid:    #e8c8d8;
+      --blush:        #FCF8FA;
+      --blush-mid:    #f5edf2;
+      --white:        #ffffff;
+      --font:         'Raleway', sans-serif;
+      --font-body:    'Outfit', sans-serif;
+    }
+    html { scroll-behavior: smooth; }
+    body { font-family: var(--font-body); background: var(--blush); color: var(--warm-slate); min-height: 100vh; line-height: 1.5; }
+    ::-webkit-scrollbar { width: 5px; }
+    ::-webkit-scrollbar-track { background: var(--dusty-rose); }
+    ::-webkit-scrollbar-thumb { background: var(--cherry); border-radius: 3px; }
+
+    /* Brand Bar */
+    .brand-bar {
+      background: var(--warm-slate); padding: 0 28px;
+      display: flex; align-items: center; justify-content: space-between;
+      height: 54px; position: sticky; top: 0; z-index: 100;
+      border-bottom: 2px solid var(--cherry);
+    }
+    .brand-logo { display: flex; align-items: center; gap: 0; text-decoration: none; }
+    .brand-amp { font-family: var(--font); font-weight: 800; font-size: 28px; color: var(--cherry); line-height: 1; margin-right: 14px; }
+    .brand-divider { width: 1px; height: 26px; background: rgba(244,226,236,0.2); margin-right: 14px; display: inline-block; }
+    .brand-wordmark { display: flex; flex-direction: column; gap: 0; }
+    .brand-booked { font-family: var(--font); font-weight: 700; font-size: 12px; letter-spacing: 0.44em; color: var(--dusty-rose); line-height: 1; }
+    .brand-rule { height: 1px; background: var(--cherry); margin: 2px 0; display: block; }
+    .brand-beyond { font-family: var(--font); font-weight: 300; font-size: 12px; letter-spacing: 0.44em; color: var(--dusty-rose); line-height: 1; }
+    .brand-tagline { font-family: var(--font-body); font-weight: 300; font-size: 10px; letter-spacing: 0.22em; color: rgba(244,226,236,0.35); text-transform: uppercase; }
+
+    /* Hero */
+    .hero { background: linear-gradient(135deg, #2E2030 0%, #3a2840 60%, #2E2030 100%); border-bottom: 2px solid var(--cherry); padding: 52px 32px 44px; position: relative; overflow: hidden; }
+    .hero::before { content: '&'; font-family: var(--font); font-weight: 800; font-size: 420px; color: rgba(204,56,96,0.06); position: absolute; right: -40px; top: -60px; line-height: 1; pointer-events: none; user-select: none; }
+    .hero::after { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 1px; background: linear-gradient(90deg, transparent 0%, var(--cherry) 30%, var(--cherry) 70%, transparent 100%); }
+    .hero-inner { max-width: 860px; margin: 0 auto; position: relative; }
+    .hero-eyebrow { font-family: var(--font-body); font-weight: 400; font-size: 10px; letter-spacing: 0.28em; color: rgba(204,56,96,0.9); text-transform: uppercase; margin-bottom: 16px; display: flex; align-items: center; gap: 10px; }
+    .hero-eyebrow::before { content: ''; display: inline-block; width: 24px; height: 1px; background: var(--cherry); }
+    .hero h1 { font-family: var(--font); font-weight: 800; font-size: clamp(28px,5vw,50px); color: var(--blush); letter-spacing: -0.02em; line-height: 1.05; margin-bottom: 8px; }
+    .hero h1 em { font-style: normal; color: var(--cherry); }
+    .hero-sub { font-family: var(--font-body); font-weight: 300; font-size: 14px; color: rgba(244,226,236,0.55); margin-bottom: 28px; max-width: 520px; letter-spacing: 0.01em; }
+
+    /* Recent bar */
+    .recent-bar { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+    .recent-label { font-family: var(--font-body); font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase; color: rgba(244,226,236,0.3); font-weight: 400; white-space: nowrap; }
+    .recent-flags { display: flex; gap: 6px; flex-wrap: wrap; }
+    .recent-flag-btn { display: flex; align-items: center; gap: 7px; padding: 5px 12px; border-radius: 2px; border: 1px solid rgba(204,56,96,0.35); background: rgba(204,56,96,0.08); cursor: pointer; font-family: var(--font-body); font-size: 12px; font-weight: 500; color: var(--dusty-rose); transition: all .15s; white-space: nowrap; letter-spacing: 0.02em; }
+    .recent-flag-btn:hover { border-color: var(--cherry); background: rgba(204,56,96,0.18); color: var(--blush); }
+    .recent-flag-btn .rflag { font-size: 16px; line-height: 1; }
+
+    /* Main */
+    .main { max-width: 860px; margin: 0 auto; padding: 32px 20px 56px; }
+
+    /* Selector */
+    .selector-wrap { margin-bottom: 28px; }
+    .selector-label { font-family: var(--font-body); font-size: 10px; font-weight: 600; letter-spacing: 0.28em; text-transform: uppercase; color: var(--cherry); display: block; margin-bottom: 8px; }
+    .country-select { width: 100%; background: var(--white); border: 1px solid var(--dusty-mid); border-radius: 2px; padding: 12px 42px 12px 16px; color: var(--warm-slate); font-size: 14px; font-family: var(--font-body); font-weight: 500; outline: none; cursor: pointer; appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23CC3860' stroke-width='2.5'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 14px center; padding-right: 36px; transition: border-color .2s, box-shadow .2s; letter-spacing: 0.01em; }
+    .country-select:focus { border-color: var(--cherry); box-shadow: 0 0 0 3px rgba(204,56,96,0.12); }
+    .country-select optgroup { font-weight: 600; color: var(--cherry); font-style: normal; }
+    .country-select option { color: var(--warm-slate); font-weight: 400; }
+
+    /* Card */
+    .card { background: var(--white); border: 1px solid var(--dusty-mid); border-radius: 3px; overflow: hidden; margin-bottom: 24px; box-shadow: 0 2px 20px rgba(46,32,48,0.07); }
+    .card-header { padding: 22px 26px; background: linear-gradient(135deg, #2E2030 0%, #3a2840 100%); border-bottom: 2px solid var(--cherry); display: flex; align-items: flex-start; gap: 18px; }
+    .country-flag { font-size: 42px; line-height: 1; flex-shrink: 0; }
+    .country-meta { flex: 1; }
+    .country-title-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
+    .country-name { font-family: var(--font); font-size: 20px; font-weight: 700; color: var(--blush); letter-spacing: 0.06em; text-transform: uppercase; }
+    .currency-badge { background: rgba(204,56,96,0.2); border: 1px solid rgba(204,56,96,0.5); color: var(--cherry-light); font-family: var(--font-body); font-size: 10px; padding: 2px 10px; border-radius: 1px; letter-spacing: 0.14em; font-weight: 600; text-transform: uppercase; }
+    .group-badge { font-family: var(--font-body); font-size: 9px; padding: 2px 8px; border-radius: 1px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; }
+    .group-east { background: rgba(220,38,38,0.2); color: #fca5a5; border: 1px solid rgba(220,38,38,0.35); }
+    .group-south { background: rgba(217,119,6,0.2); color: #fcd34d; border: 1px solid rgba(217,119,6,0.35); }
+    .country-culture { font-family: var(--font-body); color: rgba(244,226,236,0.6); font-size: 13px; line-height: 1.65; font-weight: 300; }
+
+    /* Category grid */
+    .cat-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 1px; background: var(--dusty-mid); }
+    .cat-item { background: var(--blush); padding: 15px 20px; cursor: pointer; transition: background .12s; border-left: 3px solid transparent; }
+    .cat-item:hover { background: var(--dusty-rose); }
+    .cat-item.open { background: var(--dusty-rose); border-left-color: var(--cherry); }
+    .cat-row { display: flex; align-items: flex-start; gap: 10px; }
+    .cat-icon { font-size: 19px; flex-shrink: 0; margin-top: 1px; }
+    .cat-text { flex: 1; min-width: 0; }
+    .cat-label { font-family: var(--font-body); font-weight: 600; color: var(--warm-slate); font-size: 13px; display: block; margin-bottom: 3px; }
+    .cat-tip { font-family: var(--font); color: var(--cherry); font-size: 12px; font-weight: 700; display: block; line-height: 1.4; letter-spacing: 0.02em; }
+    .cat-detail { margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--dusty-mid); font-family: var(--font-body); color: var(--slate-mid); font-size: 12px; line-height: 1.7; font-weight: 300; display: none; }
+    .cat-item.open .cat-detail { display: block; }
+
+    /* Note */
+    .card-note { padding: 13px 26px; border-top: 1px solid var(--dusty-mid); background: var(--blush-mid); display: flex; gap: 10px; align-items: flex-start; }
+    .note-icon { font-family: var(--font); color: var(--cherry); font-size: 17px; font-weight: 800; margin-top: 0; flex-shrink: 0; }
+    .note-text { font-family: var(--font-body); color: var(--slate-mid); font-size: 12px; line-height: 1.65; font-style: italic; font-weight: 300; }
+
+    /* Warning card */
+    .card-warning { padding: 14px 26px; border-top: 2px solid rgba(220,38,38,0.5); background: rgba(220,38,38,0.06); display: flex; gap: 10px; align-items: flex-start; }
+    .warning-icon { color: #dc2626; font-size: 15px; font-weight: 700; flex-shrink: 0; font-family: var(--font-body); }
+    .warning-text { font-family: var(--font-body); color: #7f1d1d; font-size: 12px; line-height: 1.6; font-weight: 400; }
+
+    /* Section header */
+    .section-header { padding: 18px 26px; border-bottom: 2px solid var(--cherry); background: linear-gradient(135deg, #2E2030 0%, #3a2840 100%); }
+    .section-header h3 { font-family: var(--font); font-size: 14px; font-weight: 700; color: var(--blush); letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 4px; }
+    .section-header p { font-family: var(--font-body); color: rgba(244,226,236,0.45); font-size: 12px; font-weight: 300; }
+
+    /* Transfer grid */
+    .transfer-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1px; background: var(--dusty-mid); }
+    .transfer-item { background: var(--blush); padding: 15px 20px; }
+    .transfer-row { display: flex; align-items: center; gap: 8px; margin-bottom: 5px; }
+    .transfer-icon { font-size: 17px; }
+    .transfer-label { font-family: var(--font-body); color: var(--warm-slate); font-size: 13px; font-weight: 600; }
+    .transfer-range { font-family: var(--font); color: var(--cherry); font-size: 14px; font-weight: 700; margin-bottom: 3px; letter-spacing: 0.02em; }
+    .transfer-note { font-family: var(--font-body); color: var(--slate-mid); font-size: 11px; font-weight: 300; }
+
+    /* Etiquette */
+    .etiquette-pad { padding: 22px 26px; background: var(--blush); }
+    .etiquette-pad h3 { font-family: var(--font); font-size: 13px; font-weight: 700; color: var(--warm-slate); letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 16px; }
+    .etiquette-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px; }
+    .etiquette-item { background: var(--blush-mid); border-radius: 2px; padding: 13px 15px; border-left: 3px solid var(--cherry); }
+    .etiquette-title { font-family: var(--font); color: var(--cherry); font-size: 11px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 5px; }
+    .etiquette-body { font-family: var(--font-body); color: var(--slate-mid); font-size: 12px; line-height: 1.6; font-weight: 300; }
+
+    /* Footer */
+    .footer { background: var(--warm-slate); border-top: 2px solid var(--cherry); padding: 28px 32px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; }
+    .footer-brand { display: flex; align-items: center; gap: 12px; }
+    .footer-amp { font-family: var(--font); font-weight: 800; font-size: 22px; color: var(--cherry); }
+    .footer-name { font-family: var(--font); font-size: 10px; font-weight: 700; letter-spacing: 0.38em; color: var(--dusty-rose); text-transform: uppercase; }
+    .footer-rule { height: 1px; background: var(--cherry); margin: 2px 0; }
+    .footer-note { font-family: var(--font-body); font-size: 10px; letter-spacing: 0.18em; color: rgba(244,226,236,0.3); text-transform: uppercase; font-weight: 300; }
+
+    @media (max-width: 520px) { .card-header { flex-direction: column; gap: 12px; } .country-flag { font-size: 34px; } .hero { padding: 36px 20px 32px; } .brand-bar { padding: 0 16px; } .brand-tagline { display: none; } }
+  </style>
+</head>
+<body>
+
+<nav class="brand-bar">
+  <a class="brand-logo" href="#">
+    <span class="brand-amp">&</span>
+    <span class="brand-divider"></span>
+    <span class="brand-wordmark">
+      <span class="brand-booked">BOOKED</span>
+      <span class="brand-rule"></span>
+      <span class="brand-beyond">BEYOND</span>
+    </span>
+  </a>
+  <span class="brand-tagline">TOOLS &middot; WORKFLOWS &middot; TRAINING</span>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <p class="hero-eyebrow">Traveller's Reference Guide</p>
+    <h1>Asian <em>Tipping</em> Guide</h1>
+    <p class="hero-sub">Customs for restaurants, private transfers, guides &amp; hotels across East &amp; South Asia</p>
+    <div class="recent-bar">
+      <span class="recent-label">Recent:</span>
+      <div class="recent-flags" id="recentFlags"></div>
+    </div>
+  </div>
+</header>
+
+<main class="main">
+  <div class="selector-wrap">
+    <label class="selector-label" for="countrySelect">Select a country</label>
+    <select class="country-select" id="countrySelect"></select>
+  </div>
+
+  <div id="countryPanel"></div>
+
+  <div class="card">
+    <div class="section-header">
+      <h3>&#127758; Universal Guide: Private Transfers &amp; Tour Guides</h3>
+      <p>General benchmarks that apply broadly across Asia</p>
+    </div>
+    <div class="transfer-grid">
+      <div class="transfer-item"><div class="transfer-row"><span class="transfer-icon">&#9992;&#65039;</span><span class="transfer-label">Airport / Port Transfer</span></div><div class="transfer-range">$5–15 USD equivalent</div><div class="transfer-note">One-way, standard sedan or van; tip only where customary</div></div>
+      <div class="transfer-item"><div class="transfer-row"><span class="transfer-icon">&#128656;</span><span class="transfer-label">Half-Day Private Transfer</span></div><div class="transfer-range">$10–20 USD equivalent</div><div class="transfer-note">3–5 hour hire with dedicated driver</div></div>
+      <div class="transfer-item"><div class="transfer-row"><span class="transfer-icon">&#128663;</span><span class="transfer-label">Full-Day Private Driver</span></div><div class="transfer-range">$15–30 USD equivalent</div><div class="transfer-note">8+ hours; includes waiting time and multiple stops</div></div>
+      <div class="transfer-item"><div class="transfer-row"><span class="transfer-icon">&#128506;&#65039;</span><span class="transfer-label">Multi-Day Driver</span></div><div class="transfer-range">$15–25/day USD equivalent</div><div class="transfer-note">Country touring; tip at end of last day</div></div>
+      <div class="transfer-item"><div class="transfer-row"><span class="transfer-icon">&#127897;&#65039;</span><span class="transfer-label">Group Tour Guide</span></div><div class="transfer-range">$3–8 USD per person</div><div class="transfer-note">Shared walking or bus tour, half to full day</div></div>
+      <div class="transfer-item"><div class="transfer-row"><span class="transfer-icon">&#127890;</span><span class="transfer-label">Private Guide — Half Day</span></div><div class="transfer-range">$10–25 USD per person</div><div class="transfer-note">3–4 hours, bespoke tour</div></div>
+      <div class="transfer-item"><div class="transfer-row"><span class="transfer-icon">&#127963;&#65039;</span><span class="transfer-label">Private Guide — Full Day</span></div><div class="transfer-range">$20–40 USD per person</div><div class="transfer-note">6–8 hours; history, culture, food, nature, etc.</div></div>
+      <div class="transfer-item"><div class="transfer-row"><span class="transfer-icon">&#127863;</span><span class="transfer-label">Specialist / Expert Guide</span></div><div class="transfer-range">$30–60+ USD per person</div><div class="transfer-note">Historians, naturalists, tea masters, etc.</div></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="etiquette-pad">
+      <h3>Universal Etiquette Tips for Asia</h3>
+      <div class="etiquette-grid">
+        <div class="etiquette-item"><div class="etiquette-title">Research before you tip</div><div class="etiquette-body">Tipping is offensive in some Asian cultures (Japan, South Korea). Always know local customs before offering.</div></div>
+        <div class="etiquette-item"><div class="etiquette-title">Use both hands</div><div class="etiquette-body">In many Asian cultures, presenting money with both hands or placing it in an envelope shows respect.</div></div>
+        <div class="etiquette-item"><div class="etiquette-title">Never tip with coins</div><div class="etiquette-body">Coins are considered low-value and disrespectful across most of Asia. Always use notes.</div></div>
+        <div class="etiquette-item"><div class="etiquette-title">Tip discreetly</div><div class="etiquette-body">In cultures where tipping is accepted, do it privately. Public tipping can cause embarrassment.</div></div>
+        <div class="etiquette-item"><div class="etiquette-title">Use local currency</div><div class="etiquette-body">Tips in local currency are far more useful than USD or EUR, which may be difficult to exchange.</div></div>
+        <div class="etiquette-item"><div class="etiquette-title">Accept refusals graciously</div><div class="etiquette-body">If a tip is declined, do not insist. In Japan and Korea especially, declining is a cultural norm, not rudeness.</div></div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="footer-brand">
+    <span class="footer-amp">&</span>
+    <div>
+      <div class="footer-name">BOOKED</div>
+      <div class="footer-rule"></div>
+      <div class="footer-name">BEYOND</div>
+    </div>
+  </div>
+  <span class="footer-note">Click any category to expand &nbsp;&middot;&nbsp; Amounts are guidelines, not obligations &nbsp;&middot;&nbsp; &copy; 2026 Booked &amp; Beyond LLC</span>
+</footer>
+
+<script>
+const COUNTRIES = [
+  // ── EAST ASIA ────────────────────────────────────────────────────────────
+  {
+    name:"China", flag:"🇨🇳", currency:"CNY (¥)", group:"east",
+    culture:"Tipping was traditionally considered offensive in China, implying a server needs charity. It is becoming more accepted in tourist hotels and international restaurants in major cities, but is still unusual and often refused in local settings.",
+    warning:"Do not tip at traditional Chinese restaurants, street food stalls, or government-run establishments — it will likely be refused and may cause embarrassment.",
+    categories:[
+      {icon:"🍽️",label:"Restaurants",tip:"Not customary / tourist hotels 10–15%",detail:"Local restaurants: never tip. International hotels and upscale tourist restaurants increasingly accept 10–15%. Check if service is already included."},
+      {icon:"☕",label:"Cafés & Tea Houses",tip:"Not expected",detail:"Chinese tea houses and cafés do not expect tips. At Western-style café chains, rounding up is occasionally done but not required."},
+      {icon:"🚕",label:"Taxis / DiDi",tip:"Not customary",detail:"DiDi (China's Uber equivalent) uses fixed fares. Standard taxis do not expect tips. Rounding up is rare but won't offend."},
+      {icon:"🚌",label:"Private Transfers",tip:"¥20–50 per trip",detail:"For private airport or touring transfers, ¥20–50 CNY is a reasonable gesture, especially for helpful drivers on longer journeys."},
+      {icon:"🎒",label:"Tour Guides",tip:"¥50–150 per person/day",detail:"Licensed guides expecting tips is growing with international tourism. ¥50–100 per person for group tours; ¥100–150 for private full-day guides."},
+      {icon:"🏨",label:"Hotels",tip:"¥10–30 per service",detail:"Luxury international hotels: ¥10–20 for housekeeping, ¥20–30 for bellhop service. Budget hotels: not expected. Leave in an envelope."},
+      {icon:"💆",label:"Spas & Massage",tip:"¥30–50 or 10%",detail:"At quality spas in tourist areas, 10% or ¥30–50 is appreciated. Street massage shops do not expect tips."},
+      {icon:"🧳",label:"Porters & Luggage Staff",tip:"¥10–20 per bag",detail:"At major train stations and airports, official porters charge fees. At hotels, ¥10–20 per bag is appreciated."},
+    ],
+    note:"China is rapidly modernizing its service culture. Young urban staff at international brands are increasingly comfortable with tips — older or rural establishments still consider it unusual."
+  },
+  {
+    name:"Japan", flag:"🇯🇵", currency:"JPY (¥)", group:"east",
+    culture:"Tipping is considered rude in Japan. The concept of 'omotenashi' (wholehearted hospitality) means exceptional service is given freely and with pride — a tip implies the server needs extra money and can cause genuine offense.",
+    warning:"DO NOT TIP in Japan. This is one of the few countries where tipping is genuinely offensive. Servers may chase you out of the restaurant to return your money.",
+    categories:[
+      {icon:"🍽️",label:"Restaurants",tip:"NEVER tip",detail:"Tipping at any restaurant in Japan — from ramen shops to Michelin-star establishments — is considered rude and disrespectful. Service is included in the culture of omotenashi."},
+      {icon:"☕",label:"Cafés & Bars",tip:"NEVER tip",detail:"No tip expected or wanted at cafés, izakayas, or cocktail bars. Excellent service is simply the standard."},
+      {icon:"🚕",label:"Taxis",tip:"NEVER tip",detail:"Japanese taxis have automated doors and immaculate service. Never tip. The driver will be offended if you try."},
+      {icon:"🚌",label:"Private Transfers",tip:"NEVER tip",detail:"Hired car drivers and transfer services do not accept tips. The fare is the complete payment."},
+      {icon:"🎒",label:"Tour Guides",tip:"Gift only — no cash",detail:"If you want to show appreciation for an outstanding guide, a small gift (omiyage — regional sweets or treats) is the appropriate gesture. Never offer cash directly."},
+      {icon:"🏨",label:"Hotels",tip:"NEVER tip / Ryokan exception",detail:"At standard hotels, never tip. At traditional ryokan, a small gratuity (pochibukuro — a tip envelope) of ¥1,000–3,000 may be left for the okami (head hostess), placed discreetly in an envelope."},
+      {icon:"🛁",label:"Onsen & Spa Staff",tip:"NEVER tip",detail:"Onsen bath attendants provide a high level of care as part of their professional pride. Tipping would be inappropriate."},
+      {icon:"🎎",label:"Cultural Experience Hosts",tip:"Gift preferred over cash",detail:"For tea ceremony hosts, ikebana teachers, or calligraphy instructors, a small wrapped gift is far more appreciated than money."},
+    ],
+    note:"Japan has zero tipping culture. The best way to show appreciation is to say 'Oishikatta desu' (That was delicious) or 'Arigatou gozaimashita' (Thank you very much) with a bow."
+  },
+  {
+    name:"North Korea", flag:"🇰🇵", currency:"KPW (₩) / USD", group:"east",
+    culture:"Travel to North Korea is extremely restricted and only possible through state-approved tour operators. All interactions with locals are tightly controlled. Tipping norms are unusual given the state-managed economy.",
+    warning:"⚠️ Travel to North Korea is not recommended by most Western governments. All tourism is state-run through KITC (Korea International Tourist Company). Check your government's travel advisory before any visit.",
+    categories:[
+      {icon:"🍽️",label:"Restaurants",tip:"USD $1–5 per table",detail:"Tourists eat at state-run restaurants. Leaving $1–5 USD per table for service staff is appreciated as staff earn very little. USD is often preferred to local currency."},
+      {icon:"☕",label:"Hotel Bars",tip:"USD $1–2 per round",detail:"At tourist hotel bars, $1–2 USD per round of drinks is a thoughtful gesture for staff."},
+      {icon:"🚕",label:"State-Arranged Transport",tip:"USD $2–5",detail:"All transport is arranged by your tour operator. Tip the driver $2–5 USD at the end of a day trip."},
+      {icon:"🎒",label:"State-Assigned Guides",tip:"USD $5–10 per person/day",detail:"Your Korean guides are state employees. $5–10 USD per person per day is the accepted norm in tour packages. Give at the end of the tour."},
+      {icon:"🏨",label:"Hotels",tip:"USD $1–2 per service",detail:"At Yanggakdo or Koryo Hotel, leaving $1–2 USD for housekeeping or bellhop service is appreciated."},
+      {icon:"📸",label:"Photography Permissions",tip:"USD $1–5",detail:"If permitted to photograph individuals (always ask your guide first), $1–5 is an appropriate gesture."},
+      {icon:"🎭",label:"Performance Artists",tip:"USD $2–5",detail:"After Mass Games performances or cultural shows, guides may facilitate a collective tip for performers."},
+      {icon:"⚠️",label:"General Guidance",tip:"Always via your guide",detail:"Never attempt to tip locals directly without your guide's knowledge — it could cause serious problems for the recipient. Always channel tips through your assigned Korean guides."},
+    ],
+    note:"All tipping in North Korea should be done in consultation with your state-assigned tour guides. USD is the preferred currency. Keep amounts modest and never ostentatious."
+  },
+  {
+    name:"South Korea", flag:"🇰🇷", currency:"KRW (₩)", group:"east",
+    culture:"South Korea has very little tipping culture. Like Japan, exceptional service is considered a professional standard, not something that requires extra compensation. Tipping can be seen as awkward or unnecessary in most local settings.",
+    warning:"Tipping is generally not expected and can occasionally cause mild awkwardness. Upscale tourist hotels and international restaurants are the main exceptions.",
+    categories:[
+      {icon:"🍽️",label:"Restaurants",tip:"Not customary",detail:"Korean restaurants — from BBQ to fine dining — do not expect tips. At high-end hotel restaurants catering to international guests, 10% may be accepted."},
+      {icon:"☕",label:"Cafés & Bars",tip:"Not expected",detail:"No tipping culture at cafés, pojangmacha (street tents), or soju bars. Service is professional and complete without it."},
+      {icon:"🚕",label:"Taxis / Kakao T",tip:"Not expected",detail:"Korean taxis are metered and reliable. No tip expected. Rounding up slightly on a cash fare is occasionally done but not required."},
+      {icon:"🚌",label:"Private Transfers",tip:"₩5,000–15,000 per trip",detail:"For private airport or touring transfers, ₩5,000–15,000 KRW is an appreciated optional gesture for excellent service."},
+      {icon:"🎒",label:"Tour Guides",tip:"₩10,000–30,000 per person/day",detail:"For DMZ tours, Seoul city guides, or private cultural tours, ₩10,000–30,000 per person per day is an increasingly accepted gesture."},
+      {icon:"🏨",label:"Hotels",tip:"₩2,000–5,000 per service",detail:"International 5-star hotels: ₩2,000–5,000 for housekeeping or bellhop is acceptable. Budget hotels and guesthouses: not expected."},
+      {icon:"💆",label:"Spas & Jjimjilbang",tip:"Not expected",detail:"Korean spas and jjimjilbang (bathhouses) are priced all-in. No tip expected for bath attendants or scrub services."},
+      {icon:"🍺",label:"Norebang & Entertainment",tip:"Not customary",detail:"Karaoke (norebang) rooms and entertainment venues charge fixed prices. No tip expected."},
+    ],
+    note:"South Korea's service culture is excellent without any tipping expectation. A sincere 'Gamsahamnida' (Thank you) and a slight bow is the best way to show appreciation."
+  },
+  {
+    name:"Mongolia", flag:"🇲🇳", currency:"MNT (₮)", group:"east",
+    culture:"Tipping is not deeply embedded in Mongolian culture but is genuinely appreciated, particularly in Ulaanbaatar's restaurants and for tourism services. The hospitality is legendary — especially when hosted in ger camps.",
+    categories:[
+      {icon:"🍽️",label:"Restaurants",tip:"10% in Ulaanbaatar",detail:"10% is appreciated at restaurants in Ulaanbaatar. At local canteens and countryside establishments, rounding up is sufficient."},
+      {icon:"☕",label:"Cafés",tip:"Round up",detail:"Leave small change or round up. Café culture is growing in Ulaanbaatar."},
+      {icon:"🚕",label:"Taxis",tip:"Round up + 10%",detail:"Agree fares before starting — Ulaanbaatar taxis often negotiate. Add 10% for reliable service."},
+      {icon:"🚌",label:"Private Transfers",tip:"₮5,000–15,000 per trip",detail:"₮5,000–10,000 for city runs. More for countryside or Gobi Desert transfers."},
+      {icon:"🎒",label:"Tour Guides",tip:"₮10,000–30,000 per person/day",detail:"Eagle festival guides, Gobi Desert tours, and Terelj National Park guides: ₮10,000–20,000 per person per day. More for specialist nomadic culture guides."},
+      {icon:"🏨",label:"Hotels & Ger Camps",tip:"₮5,000–10,000 per night",detail:"Housekeeping and staff at ger (yurt) camps: ₮5,000–10,000 per night. Genuinely appreciated in remote areas."},
+      {icon:"🐎",label:"Horse & Camel Guides",tip:"₮10,000–20,000",detail:"Horse trekking and camel riding guides in the Gobi or steppe: ₮10,000–20,000 per day. Critical income in rural areas."},
+      {icon:"🎻",label:"Traditional Musicians / Throat Singers",tip:"₮5,000–10,000",detail:"For private throat singing (khoomii) performances or morin khuur concerts at ger camps: ₮5,000–10,000 per person."},
+    ],
+    note:"Mongolia's nomadic hospitality tradition means hosting is sacred — if a family welcomes you into their ger, a small gift (sweets, tea, or a token) is more appropriate than cash. Save tips for professional tourism services."
+  },
+  {
+    name:"Taiwan", flag:"🇹🇼", currency:"TWD (NT$)", group:"east",
+    culture:"Taiwan has minimal tipping culture in everyday life. Service charges (10%) are automatically added at most restaurants and hotels. Outside of these, tipping is uncommon but not offensive.",
+    categories:[
+      {icon:"🍽️",label:"Restaurants",tip:"Service charge included (10%)",detail:"Most mid-range to upscale restaurants add a 10% service charge. At local night market stalls and casual eateries, no tip is expected."},
+      {icon:"☕",label:"Cafés & Bubble Tea",tip:"Not expected",detail:"No tip expected at cafés or the famous bubble tea shops. Rounding up at independent cafés is a friendly gesture."},
+      {icon:"🚕",label:"Taxis / Uber",tip:"Round up",detail:"Taiwanese taxis are metered and honest. Rounding up to the nearest NT$10 is a common and appreciated gesture."},
+      {icon:"🚌",label:"Private Transfers",tip:"NT$100–300 per trip",detail:"NT$100–200 for airport transfers. For full-day touring drivers, NT$200–300 is appropriate."},
+      {icon:"🎒",label:"Tour Guides",tip:"NT$200–500 per person/day",detail:"For Sun Moon Lake, Taroko Gorge, or Jiufen tours, NT$200–300 per person. Private guides: NT$300–500."},
+      {icon:"🏨",label:"Hotels",tip:"NT$50–100 per service",detail:"International hotels: NT$50–100 for bellhop or housekeeping if service was exceptional. Budget hotels: not expected."},
+      {icon:"🛵",label:"Scooter / Bike Tour Guides",tip:"NT$100–200",detail:"Popular scooter and cycling tour guides in Hualien or Taipei: NT$100–200 per person for good service."},
+      {icon:"💆",label:"Traditional Massage",tip:"NT$100–200",detail:"At traditional foot reflexology or body massage shops, NT$100–200 for quality service is appreciated."},
+    ],
+    note:"Taiwan is famous for its friendly, helpful culture. The 10% service charge covers most situations. At night markets and street food stalls, simply enjoy the food — no tip needed or expected."
+  },
+
+  // ── SOUTH ASIA ───────────────────────────────────────────────────────────
+  {
+    name:"Afghanistan", flag:"🇦🇫", currency:"AFN (؋)", group:"south",
+    culture:"Afghanistan is currently under Taliban governance and is not open to recreational tourism. These customs reflect historical norms for aid workers, journalists, and essential travelers only.",
+    warning:"⚠️ Afghanistan is designated a DO NOT TRAVEL destination by all Western governments. This information is for essential travelers (aid workers, journalists) only. Consult your organization's security guidelines.",
+    categories:[
+      {icon:"🍽️",label:"Restaurants",tip:"Round up or 10%",detail:"At Kabul's limited restaurant scene for international workers, rounding up or 10% is appreciated. Most dining for visitors is through guesthouse or compound catering."},
+      {icon:"🚕",label:"Taxis",tip:"Agree fare in advance",detail:"Always negotiate the fare before starting. Tipping is not customary — paying the agreed fare is sufficient."},
+      {icon:"🚌",label:"Private Transfers",tip:"AFN 200–500 per trip",detail:"For hired vehicles, 200–500 AFN or equivalent USD is an appropriate gesture for reliable drivers in difficult conditions."},
+      {icon:"🎒",label:"Fixers & Local Guides",tip:"USD $10–30 per day",detail:"Professional fixers and local guides for journalists or aid workers: $10–30 USD per day depending on risk and expertise."},
+      {icon:"🏨",label:"Guesthouses",tip:"USD $2–5 per night",detail:"At NGO or international guesthouses, $2–5 for house staff per night is appreciated. Staff wages are often very low."},
+      {icon:"🔒",label:"Security Personnel",tip:"Do not tip",detail:"Never tip security personnel or checkpoint guards — it can be misinterpreted or create complications."},
+      {icon:"🤝",label:"Community Hosts",tip:"Gift preferred",detail:"If hosted by a community, a practical gift (tea, sugar, phone credit) is more appropriate than cash."},
+      {icon:"⚠️",label:"General Advisory",tip:"USD preferred",detail:"USD is widely accepted and often preferred. Keep amounts proportionate and discreet given the security environment."},
+    ],
+    note:"⚠️ Afghanistan is not safe for recreational tourism. If traveling for essential purposes, follow your organization's security protocols. All interactions should be guided by your local security advisor."
+  },
+  {
+    name:"Bangladesh", flag:"🇧🇩", currency:"BDT (৳)", group:"south",
+    culture:"Tipping is common and expected in Bangladesh, especially in Dhaka's restaurants and hotels. Service staff wages are low and tips are an important part of income.",
+    categories:[
+      {icon:"🍽️",label:"Restaurants",tip:"10%",detail:"10% is expected at mid-range restaurants in Dhaka and Chittagong. At local dhabas and street food, rounding up ৳20–50 is appreciated."},
+      {icon:"☕",label:"Cafés & Tea Stalls",tip:"Round up ৳10–20",detail:"At traditional tea stalls (cha), leave small coins. At modern cafés in Dhaka, rounding up or 10% is kind."},
+      {icon:"🚕",label:"CNG Auto-Rickshaws / Taxis",tip:"Round up + ৳20–50",detail:"Negotiate the fare beforehand. Add ৳20–50 for a fair driver, especially for longer trips."},
+      {icon:"🚌",label:"Private Transfers",tip:"৳100–300 per trip",detail:"৳100–200 for city transfers. For longer touring, ৳200–400 for full-day driver hire."},
+      {icon:"🎒",label:"Tour Guides",tip:"৳300–600 per person/day",detail:"Sundarbans mangrove tours, Cox's Bazar, and Sylhet tea estate guides: ৳300–500 per person. Private guides: ৳500–800."},
+      {icon:"🏨",label:"Hotels",tip:"৳50–150 per service",detail:"Housekeeping: ৳50–100 per night. Bellhop: ৳50–100 per bag. At budget guesthouses, ৳20–50 is generous."},
+      {icon:"🚣",label:"Boat Operators (Sundarbans)",tip:"৳200–500",detail:"Boat drivers and guides in the Sundarbans: ৳200–500 per day — essential income for remote community workers."},
+      {icon:"🛺",label:"Rickshaw Pullers",tip:"৳20–50",detail:"Always round up generously for cycle rickshaw pullers. ৳20–50 above the fare is a small gesture with real impact."},
+    ],
+    note:"Bangladesh is a generous, hospitable country. Service workers are among the lowest paid in Asia — your tip makes a meaningful difference. Always tip in BDT rather than foreign currency."
+  },
+  {
+    name:"Bhutan", flag:"🇧🇹", currency:"BTN (Nu) / INR (₹)", group:"south",
+    culture:"Bhutan's unique high-value, low-impact tourism model includes a daily minimum spend that covers most services. Tipping is appreciated as an additional gesture but is not obligatory given the structured tourism fee.",
+    categories:[
+      {icon:"🍽️",label:"Restaurants",tip:"Nu 100–200 per table",detail:"Most meals are included in Bhutan's tourism package. At restaurants outside your itinerary, Nu 100–200 per table is appreciated."},
+      {icon:"☕",label:"Cafés",tip:"Round up",detail:"Leave small change or round up. Bhutan's café culture is modest and friendly."},
+      {icon:"🚕",label:"Taxis",tip:"Round up + Nu 50",detail:"Bhutanese taxis are reasonably priced. Round up the fare and add Nu 50 for helpful drivers."},
+      {icon:"🚌",label:"Private Transfers",tip:"Nu 200–500 per day",detail:"Your tour operator assigns drivers. Nu 200–500 per day for your driver is a standard and appreciated gesture."},
+      {icon:"🎒",label:"Tour Guides",tip:"Nu 500–1000 per person/day",detail:"Bhutanese guides are licensed, knowledgeable, and essential to the experience. Nu 500–1000 per person per day is the widely accepted norm."},
+      {icon:"🏨",label:"Hotels & Lodges",tip:"Nu 100–300 per night",detail:"Housekeeping: Nu 100–200 per night. Bellhop: Nu 100 per bag. At luxury lodges (Amankora, etc.), Nu 200–500 is appropriate."},
+      {icon:"🏔️",label:"Trekking Guides & Porters",tip:"Nu 300–600 per day",detail:"For Druk Path, Snowman, or other treks, tip guides Nu 300–500/day and porters Nu 200–400/day at journey's end."},
+      {icon:"🏯",label:"Dzong & Temple Guides",tip:"Nu 100–200",detail:"Local guides at Paro Taktsang (Tiger's Nest) or Punakha Dzong: Nu 100–200 for a personalized tour."},
+    ],
+    note:"Bhutan's daily tourism levy (currently $100/day minimum) funds most services. Tips go directly to individual workers and are a meaningful supplement to their income. Give in Ngultrum (Nu) — equivalent to INR."
+  },
+  {
+    name:"India", flag:"🇮🇳", currency:"INR (₹)", group:"south",
+    culture:"Tipping ('baksheesh') is deeply embedded in Indian culture and is expected across the service industry. 10% at restaurants, tips for drivers and guides, and daily housekeeping tips are all standard practice.",
+    categories:[
+      {icon:"🍽️",label:"Restaurants",tip:"10% (check bill first)",detail:"10% is the norm. Many upscale restaurants add a service charge — check the bill. If not included, 10% in cash directly to the server."},
+      {icon:"☕",label:"Chai Stalls & Cafés",tip:"Round up ₹5–20",detail:"At roadside chai stalls, leave the small change. At modern cafés, round up or add 10%."},
+      {icon:"🚕",label:"Taxis / Auto-Rickshaws / Ola",tip:"Round up + 10%",detail:"For app-based taxis, round up and add ₹20–50 for good service. For auto-rickshaws, round up generously — they often run on very thin margins."},
+      {icon:"🚌",label:"Private Transfers",tip:"₹100–300 per trip",detail:"₹100–200 for city runs. For full-day private drivers touring Rajasthan, Kerala, or the Himalayas, ₹300–500 per day is expected and fair."},
+      {icon:"🎒",label:"Tour Guides",tip:"₹300–800 per person/day",detail:"Licensed guides at the Taj Mahal, Jaipur forts, Kerala backwaters, or Varanasi ghats: ₹300–500 per person. Private full-day guides: ₹500–800."},
+      {icon:"🏨",label:"Hotels",tip:"₹50–200 per service",detail:"Housekeeping: ₹50–100 per night. Bellhop: ₹50–100 per bag. Room service: ₹50–100. At luxury properties (Taj, Oberoi), ₹100–200 per service."},
+      {icon:"🐘",label:"Elephant Mahouts & Wildlife Guides",tip:"₹200–500",detail:"For elephant rides (Jaipur), tiger safaris (Ranthambhore, Kanha), or boat rides (backwaters), ₹200–500 for guides and naturalists."},
+      {icon:"🛕",label:"Temple Priests & Puja Guides",tip:"₹50–200 (donation)",detail:"At temples, offer donations to the hundi (donation box) rather than directly to priests. For a personalized puja ceremony, ₹100–200 is appropriate."},
+    ],
+    note:"India's service economy runs significantly on baksheesh. Carry plenty of small notes (₹10, ₹20, ₹50) — they're essential for everyday gratitude. Never tip with coins; always use notes."
+  },
+  {
+    name:"Maldives", flag:"🇲🇻", currency:"MVR (Rf) / USD", group:"south",
+    culture:"The Maldives is a luxury resort destination where service charges (10–12%) are standard. Most resorts operate on all-inclusive or full-board packages. Tipping is appreciated beyond the service charge for exceptional personal service.",
+    categories:[
+      {icon:"🍽️",label:"Restaurants",tip:"Service charge included / extra 10%",detail:"Service charge is included at all resort restaurants. Adding an extra 10% cash tip for exceptional dining service is appreciated."},
+      {icon:"🏝️",label:"Resort Staff (General)",tip:"USD $2–5 per day per person",detail:"For all-inclusive resorts, tipping the team collectively $2–5 per person per day in the tip box provided is the recommended approach."},
+      {icon:"🤿",label:"Dive Instructors & Water Sports",tip:"USD $10–20 per session",detail:"Dive masters, snorkeling guides, and water sports instructors: $10–20 per person per half-day. More for exceptional PADI instruction."},
+      {icon:"💆",label:"Spa Therapists",tip:"USD $5–15 per treatment",detail:"$5–10 for standard treatments. $10–15 for longer or exceptional spa sessions. Many resorts add spa service charges automatically."},
+      {icon:"⛵",label:"Dhoni Boat Captains",tip:"USD $5–10",detail:"For sunset cruises, dolphin watching, or island-hopping dhoni trips: $5–10 per person for the captain and crew."},
+      {icon:"🏊",label:"Personal Butler (Luxury Villas)",tip:"USD $20–50 per stay",detail:"For private villa stays with dedicated butlers, $20–50 for a short stay or $50–100 for a week is appropriate. Give personally at checkout."},
+      {icon:"🎒",label:"Excursion & Island Guides",tip:"USD $5–10 per person",detail:"Local island, fishing village, and cultural experience guides: $5–10 per person for a half-day."},
+      {icon:"🐠",label:"Marine Biologists & Naturalists",tip:"USD $10–20",detail:"Specialist reef ecologists and marine naturalists accompanying dive or snorkel trips: $10–20 per person per session."},
+    ],
+    note:"In the Maldives, USD is as widely accepted as MVR. Most resorts have a staff tipping fund — check your welcome pack for guidance. Tipping individual staff is always appreciated in addition to any pooled fund."
+  },
+  {
+    name:"Nepal", flag:"🇳🇵", currency:"NPR (Rs)", group:"south",
+    culture:"Tipping is firmly established in Nepal's tourism culture and is an important source of income for guides, porters, and trekking staff. 10% at restaurants in tourist areas and daily tips for trekking crews are standard.",
+    categories:[
+      {icon:"🍽️",label:"Restaurants",tip:"10%",detail:"10% is expected at Thamel and Lakeside (Pokhara) restaurants. At local dal bhat places, round up Rs 50–100."},
+      {icon:"☕",label:"Tea Houses (Trekking)",tip:"Rs 100–200 per meal",detail:"Along trekking routes, tea house staff work incredibly hard at altitude. Rs 100–200 per meal above the posted price is much appreciated."},
+      {icon:"🚕",label:"Taxis",tip:"Round up + Rs 50",detail:"Agree fare beforehand. Add Rs 50 for reliable service. Taximeters are rarely used — negotiate first."},
+      {icon:"🚌",label:"Private Transfers",tip:"Rs 200–500 per trip",detail:"Rs 200–300 for Kathmandu city runs. Rs 400–600 for Pokhara or Chitwan full-day drivers."},
+      {icon:"🎒",label:"Trekking Guides",tip:"Rs 1,000–2,000 per person/day",detail:"For Everest Base Camp, Annapurna Circuit, or Langtang treks, Rs 1,000–1,500 per person per day for guides is the established norm. More for difficult expeditions."},
+      {icon:"🏔️",label:"Porters",tip:"Rs 500–1,000 per day",detail:"Porters carry enormous loads at altitude for very modest wages. Rs 500–1,000 per day is appropriate, given at the end of the trek in a lump sum."},
+      {icon:"🏨",label:"Hotels & Lodges",tip:"Rs 100–300 per service",detail:"Housekeeping: Rs 100–200 per night. Bellhop: Rs 100 per bag. At luxury Kathmandu hotels: Rs 200–300 per service."},
+      {icon:"🛕",label:"Temple & Heritage Guides",tip:"Rs 300–500",detail:"Pashupatinath, Boudhanath, and Patan Durbar Square licensed guides: Rs 300–500 per person for a quality tour."},
+    ],
+    note:"Tipping trekking staff in Nepal is considered an ethical obligation, not just courtesy. Guides and porters often support entire extended families. The Trekking Agencies Association of Nepal (TAAN) provides minimum tipping guidelines — consult them before your trek."
+  },
+  {
+    name:"Pakistan", flag:"🇵🇰", currency:"PKR (Rs)", group:"south",
+    culture:"Tipping is common and appreciated in Pakistan, particularly in Lahore and Islamabad's restaurant scene. Hospitality is a core cultural value — 'Mehman nawazi' (guest hosting) — and service workers appreciate recognition.",
+    categories:[
+      {icon:"🍽️",label:"Restaurants",tip:"10%",detail:"10% is the standard at sit-down restaurants in major cities. At local dhabas and karahi restaurants, rounding up Rs 100–200 is generous."},
+      {icon:"☕",label:"Chai Dhabas & Cafés",tip:"Round up Rs 20–50",detail:"At traditional chai dhabas, leave small change. At modern cafés in Lahore or Islamabad, round up or 10%."},
+      {icon:"🚕",label:"Taxis / Careem / InDriver",tip:"Round up + Rs 50–100",detail:"App-based taxis are metered. Round up and add Rs 50–100 for good drivers. Always negotiate with local taxis first."},
+      {icon:"🚌",label:"Private Transfers",tip:"Rs 200–500 per trip",detail:"Rs 200–300 for city runs. For Lahore to Islamabad or Karakoram Highway touring, Rs 500–800 per day for drivers."},
+      {icon:"🎒",label:"Tour Guides",tip:"Rs 500–1500 per person/day",detail:"Lahore Fort, Badshahi Mosque, and Mohenjo-daro guides: Rs 500–800 per person. Karakoram (K2 base camp area) and mountain guides: Rs 1,000–1,500."},
+      {icon:"🏨",label:"Hotels",tip:"Rs 100–300 per service",detail:"Housekeeping: Rs 100–200 per night. Bellhop: Rs 100 per bag. At luxury Lahore or Islamabad hotels: Rs 200–300 per service."},
+      {icon:"🏔️",label:"Mountain & Trekking Guides",tip:"Rs 1,000–2,000 per day",detail:"For K2 base camp, Fairy Meadows, or Hunza valley treks, Rs 1,000–2,000 per guide per day. Porters: Rs 600–1,000 per day."},
+      {icon:"🎨",label:"Craft Artisans & Workshop Hosts",tip:"Rs 200–500",detail:"For guided visits to truck art workshops, carpet weavers, or embroidery artisans in Multan or Peshawar, Rs 200–500 is a kind gesture."},
+    ],
+    note:"Pakistan is one of Asia's most underrated and warmly hospitable destinations. Tipping in PKR is always preferred. Carry small denomination notes (Rs 50, Rs 100) for everyday appreciation."
+  },
+  {
+    name:"Sri Lanka", flag:"🇱🇰", currency:"LKR (Rs)", group:"south",
+    culture:"Tipping is common and expected in Sri Lanka, especially at tourist restaurants and hotels. Service charges are often included in hotel bills but direct tips to individuals are always appreciated separately.",
+    categories:[
+      {icon:"🍽️",label:"Restaurants",tip:"10% (check bill first)",detail:"10% is the norm at tourist restaurants in Colombo, Galle, and Kandy. Check if service charge is included first — if so, add a small cash tip directly to the server."},
+      {icon:"☕",label:"Cafés & Local Eateries",tip:"Round up Rs 50–100",detail:"At local rice and curry places, round up generously. At modern cafés, 10% is appreciated."},
+      {icon:"🚕",label:"Tuk-Tuks / PickMe",tip:"Round up + Rs 50–100",detail:"App-based PickMe tuk-tuks use meters. Round up and add Rs 50–100. With private tuk-tuks, negotiate the fare then tip Rs 50–100 for reliable service."},
+      {icon:"🚌",label:"Private Transfers",tip:"Rs 300–600 per trip",detail:"Rs 300–500 for Colombo airport runs. For full-day touring drivers covering Sigiriya, Dambulla, or Ella: Rs 500–800 per day."},
+      {icon:"🎒",label:"Tour Guides",tip:"Rs 500–1500 per person/day",detail:"Sigiriya Rock, Temple of the Tooth, and Yala safari guides: Rs 500–800 per person. Private history or wildlife guides: Rs 1,000–1,500."},
+      {icon:"🏨",label:"Hotels & Resorts",tip:"Rs 100–300 per service",detail:"Housekeeping: Rs 100–200 per night. Bellhop: Rs 100–150 per bag. At luxury beach resorts (Mirissa, Tangalle): Rs 200–500 per service."},
+      {icon:"🐘",label:"Wildlife & Elephant Guides",tip:"Rs 500–1,000",detail:"Safari guides at Yala, Udawalawe, or Minneriya: Rs 500–800 per person. Elephant sanctuary workers: Rs 500–1,000 for an excellent experience."},
+      {icon:"🏄",label:"Surf & Water Sports Instructors",tip:"Rs 500–1,000",detail:"Surf instructors at Arugam Bay or Mirissa: Rs 500–1,000 per lesson. Whale watching boat crew: Rs 200–500 per person."},
+    ],
+    note:"Sri Lanka's tourism industry was significantly impacted by the 2022 economic crisis. Tips make a genuine difference to workers' livelihoods. Always tip in LKR — the currency crisis made USD tips difficult to exchange at fair rates."
+  },
+];
+
+const GROUPS = {east:"East Asia", south:"South Asia"};
+
+let selectedIdx = 0, openCatKey = null, recentIdxs = [];
+
+function buildDropdown() {
+  const sel = document.getElementById("countrySelect");
+  const groups = {east:[], south:[]};
+  COUNTRIES.forEach((c,i) => groups[c.group].push({c,i}));
+  const labels = {east:"🌏 East Asia", south:"🌏 South Asia"};
+  Object.entries(labels).forEach(([key,label]) => {
+    const og = document.createElement("optgroup");
+    og.label = label;
+    groups[key].forEach(({c,i}) => {
+      const opt = document.createElement("option");
+      opt.value = i; opt.textContent = c.flag + " " + c.name;
+      if (i === selectedIdx) opt.selected = true;
+      og.appendChild(opt);
+    });
+    sel.appendChild(og);
+  });
+  sel.addEventListener("change", e => {
+    selectedIdx = parseInt(e.target.value); openCatKey = null;
+    pushRecent(selectedIdx); renderRecent(); renderPanel();
+  });
+}
+
+function pushRecent(idx) {
+  recentIdxs = recentIdxs.filter(i => i !== idx);
+  recentIdxs.unshift(idx);
+  if (recentIdxs.length > 3) recentIdxs = recentIdxs.slice(0,3);
+}
+
+function renderRecent() {
+  const container = document.getElementById("recentFlags");
+  container.innerHTML = "";
+  recentIdxs.forEach(idx => {
+    const c = COUNTRIES[idx];
+    const btn = document.createElement("button");
+    btn.className = "recent-flag-btn";
+    btn.innerHTML = '<span class="rflag">' + c.flag + "</span>" + c.name;
+    btn.addEventListener("click", () => {
+      selectedIdx = idx; openCatKey = null;
+      document.getElementById("countrySelect").value = idx;
+      pushRecent(idx); renderRecent(); renderPanel();
+    });
+    container.appendChild(btn);
+  });
+}
+
+function renderPanel() {
+  const c = COUNTRIES[selectedIdx];
+  const panel = document.getElementById("countryPanel");
+  const groupBadge = '<span class="group-badge group-' + c.group + '">' + GROUPS[c.group] + "</span>";
+
+  const warningHTML = c.warning
+    ? '<div class="card-warning"><span class="warning-icon">&#9888;</span><p class="warning-text">' + c.warning + "</p></div>"
+    : "";
+
+  const catItems = c.categories.map((cat,i) => {
+    const key = selectedIdx + "-" + i;
+    const isOpen = openCatKey === key;
+    return '<div class="cat-item' + (isOpen ? " open" : "") + '" data-key="' + key + '" role="button" aria-expanded="' + isOpen + '" tabindex="0"><div class="cat-row"><span class="cat-icon">' + cat.icon + '</span><div class="cat-text"><span class="cat-label">' + cat.label + '</span><span class="cat-tip">' + cat.tip + '</span></div></div><div class="cat-detail">' + cat.detail + "</div></div>";
+  }).join("");
+
+  panel.innerHTML =
+    '<div class="card"><div class="card-header"><span class="country-flag">' + c.flag +
+    '</span><div class="country-meta"><div class="country-title-row"><span class="country-name">' + c.name +
+    '</span><span class="currency-badge">' + c.currency + "</span>" + groupBadge +
+    '</div><p class="country-culture">' + c.culture +
+    '</p></div></div><div class="cat-grid">' + catItems +
+    '</div>' + warningHTML +
+    '<div class="card-note"><span class="note-icon">&</span><p class="note-text">' + c.note + "</p></div></div>";
+
+  panel.querySelectorAll(".cat-item").forEach(el => {
+    const activate = () => { openCatKey = openCatKey === el.dataset.key ? null : el.dataset.key; renderPanel(); };
+    el.addEventListener("click", activate);
+    el.addEventListener("keydown", e => { if (e.key==="Enter"||e.key===" ") { e.preventDefault(); activate(); } });
+  });
+  window.scrollTo({top: document.querySelector(".main").offsetTop - 16, behavior: "smooth"});
+}
+
+buildDropdown(); pushRecent(0); renderRecent(); renderPanel();
+</script>
+</body>
+</html>
